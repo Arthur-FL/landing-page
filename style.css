@@ -91,3 +91,43 @@ a, a:visited {
     border: none;
     border-radius: 8px;
 }
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    padding-top: 48px;
+}
+
+.cards-text {
+    display: flex;
+    gap: 48px;
+}
+
+.combo {
+    display: flex;
+    flex-wrap: wrap;
+    width: 180px;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.card {
+    height: 180px;
+    border: 4px solid #3882f6;
+    border-radius: 12px;
+    flex: auto;
+}
+
+.description {
+    color: #36454f;
+    font-size: 18px;
+}
+
+.headline {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
