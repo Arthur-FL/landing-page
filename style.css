@@ -24,7 +24,7 @@ h1 {
 }
 
 .image {
-    background-color: gray;
+    background-color: #36454f;
     color: #f9faf8;
     flex: 1 0 auto;
     display: flex;
@@ -98,6 +98,7 @@ a, a:visited {
     align-items: center;
     gap: 48px;
     padding-top: 48px;
+    padding-bottom: 148px;
 }
 
 .cards-text {
@@ -130,4 +131,31 @@ a, a:visited {
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    padding: 132px 0;
+}
+
+.quote-combo {
+    display: flex;
+    flex-direction: column;
+    width: 850px;
+    gap: 4px;
+}
+
+.quote-text {
+    font-weight: 300;
+    font-size: 36px;
+    color: #1F2937;
+    font-style: italic;
+}
+
+.quote-author {
+    align-self: flex-end;
+    font-weight: 900;
+    font-size: 24px;
 }
