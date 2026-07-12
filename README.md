@@ -1,2 +1,2 @@
 # landing-page
-A TOP's project that focuses on building a landing page from scratch
+Website that serves as template for a landing page. This is a project related to The Odin Project curriculum.
