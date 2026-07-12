@@ -159,3 +159,57 @@ a, a:visited {
     font-weight: 900;
     font-size: 24px;
 }
+
+.signing {
+    display: flex;
+    justify-content: center;
+    padding: 128px 0;
+}
+
+.calling-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 212px;
+    background-color: #3882f6;
+    padding: 54px 128px;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.calling-text {
+    display: flex;
+    flex-direction: column;
+    color: #f9faf8;
+    gap: 4px;
+}
+
+#main-call {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+#secondary-call {
+    font-size: 18px;
+}
+
+.calling-card button {
+    width: 120px;
+    height: 36px;
+    flex: 1 0 auto;
+    font-size: 16px;
+    border: 2px solid #f9faf8;
+    border-radius: 8px;
+    font-weight: 900;
+    background-color: #3882f6;
+    color: #f9faf8;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color: #e5e7eb;
+    padding: 42px;
+    font-size: 18px;
+}
